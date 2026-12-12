@@ -2,6 +2,15 @@
 
 The version scheme follows the other IFDD templates: `YY.MM.N`.
 
+## [26.12.11] - 2026-12-11
+
+- Version aligned across all ifdd-de repositories (26.12.11).
+- Base of the user images `quay.io/jupyter/minimal-notebook:2026-12-07` (before
+  2026-11-23): Python 3.14 (before 3.13), JupyterLab 4.6.7.
+- oauthenticator 17.6.0 (before 17.5.0; one state cookie per login attempt). The
+  private `_token_to_auth_model` used by the token renewal is unchanged.
+- Docker-in-Docker 29.10.2 (before 29.10.0).
+
 ## [26.11.11] - 2026-11-24
 
 - Version aligned across all ifdd-de repositories (26.11.11).

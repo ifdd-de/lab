@@ -55,7 +55,7 @@ async def refresh_user_hook(authenticator, user, auth_state):
     """Renew the access token shortly before it expires.
 
     OAuthenticator's own refresh_user renews only after the token has
-    expired (oauthenticator 17.5.0), so a notebook could receive a token that
+    expired (oauthenticator 17.6.0), so a notebook could receive a token that
     is valid for a few seconds. Returns True while the token is fresh, the new
     auth model after a renewal, False when the user has to log in again (the
     Keycloak session ended), None to fall back to the default.
@@ -78,7 +78,7 @@ async def refresh_user_hook(authenticator, user, auth_state):
         return False
     token_info.setdefault("refresh_token", refresh_token)
     try:
-        # Private in oauthenticator 17.5.0; pinned in hub/requirements.txt and
+        # Private in oauthenticator 17.6.0; pinned in hub/requirements.txt and
         # covered by tests/test_hub_config.py.
         return await authenticator._token_to_auth_model(token_info)
     except Exception as error:  # noqa: BLE001
