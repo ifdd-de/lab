@@ -4,6 +4,17 @@ The version scheme follows the other IFDD templates: `YY.MM.XY`, X is the
 variant (0 development/demo, 1 first production variant, …), Y the attempt;
 releases before 26.11.11 followed `YY.MM.N`.
 
+## [26.12.14] - 2026-12-31
+
+- Version aligned across all ifdd-de repositories (26.12.14).
+- User images on `quay.io/jupyter/minimal-notebook:2026-12-28` (before
+  2026-12-07): JupyterLab 4.7.0, JupyterHub 6.3.0 and the glibc with the fix of
+  CVE-2026-136270.
+- Hub: JupyterHub 6.3.0, jupyterhub-idle-culler 2.1.0, psycopg 3.3.11. User
+  images: pandas 3.1.2, SQLAlchemy 2.1.10.
+- CI: apt no longer reads the Microsoft packages of the runner image, which
+  sometimes answer 403; downloads are tried again.
+
 ## [26.12.13] - 2026-12-31
 
 - Version aligned across all ifdd-de repositories (26.12.13).

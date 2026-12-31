@@ -13,7 +13,7 @@
   ],
   "ifdd_lab_network": "lab-net",
   "ifdd_lab_hub_base_image": "node:26-slim",
-  "ifdd_lab_kernel_base_image": "quay.io/jupyter/minimal-notebook:2026-12-07",
+  "ifdd_lab_kernel_base_image": "quay.io/jupyter/minimal-notebook:2026-12-28",
   "ifdd_lab_postgres_image": "postgres:18",
   "ifdd_lab_dind_image": "docker:29.10.2-dind",
   "ifdd_lab_images": "default",
