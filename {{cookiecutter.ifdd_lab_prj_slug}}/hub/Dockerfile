@@ -27,7 +27,7 @@ COPY hub/requirements.txt /tmp/requirements.txt
 RUN python3 -m venv /opt/hub \
  && /opt/hub/bin/pip install --no-cache-dir -r /tmp/requirements.txt \
  && rm /tmp/requirements.txt \
- && npm install -g --no-fund --no-audit configurable-http-proxy@5.4.0 \
+ && npm install -g --fetch-retries=5 --no-fund --no-audit configurable-http-proxy@5.4.0 \
  && npm cache clean --force
 
 ENV PATH=/opt/hub/bin:$PATH

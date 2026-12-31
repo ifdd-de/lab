@@ -35,7 +35,7 @@ the certificates and the local hub configuration out of every later
 | `ifdd_lab_docker_mode` | `dind` | `dind`: own privileged Docker daemon, socket shared by volume, no TCP; `socket`: host's `/var/run/docker.sock` |
 | `ifdd_lab_network` | `lab-net` | internal network of the hub, created once by hand, which the proxy joins (`ifdd_proxy_extra_networks` of `ifdd-de/proxy`) |
 | `ifdd_lab_hub_base_image` | `node:26-slim` | base of the hub image (configurable-http-proxy needs Node.js 22 or later; Python from Debian) |
-| `ifdd_lab_kernel_base_image` | `quay.io/jupyter/minimal-notebook:2026-12-07` | base of the images of the user servers (JupyterLab 4.6.7, JupyterHub 6.2.0, Python 3.14, XeLaTeX) |
+| `ifdd_lab_kernel_base_image` | `quay.io/jupyter/minimal-notebook:2026-12-28` | base of the images of the user servers (JupyterLab 4.7.0, JupyterHub 6.3.0, Python 3.14, XeLaTeX) |
 | `ifdd_lab_postgres_image` | `postgres:18` | hub database |
 | `ifdd_lab_dind_image` | `docker:29.10.2-dind` | DinD image |
 | `ifdd_lab_images` | `default` | images offered at start, comma-separated; each is a directory `images/<name>/` (the hook copies `default` for new names) |
